@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">آریا بار</string>
+    <string name="no_app_found">برنامه‌ای برای باز کردن این لینک پیدا نشد</string>
+    <string name="downloading">در حال دانلود…</string>
+</resources>
